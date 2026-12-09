@@ -1,5 +1,5 @@
 - 👋 Olá, eu sou @leonardoodsilva
-- 👀 Estou visando me graduar em ADS
+- 👀 Estou visando me especializar em módulos do sistema ERP Sankhya
 - 🌱 Atualmente, prático a habilidade de expor minhas ideias
 - 💞️ Procuro me desenvolver no âmbito acadêmico e do trabalho
 - 📖 Desenvolvo minha habilidade de escrita
